@@ -5,4 +5,4 @@ compatibility_date = "2024-06-14"
 [[d1_databases]]
 binding = "DB" # available in your Worker on env.DB
 database_name = "web_analytics"
-database_id = "<unique-ID-for-your-database>"
+database_id = "ad2f3ccc-6358-4db7-b621-96fc28e6bb3e"
